@@ -136,4 +136,9 @@ public class OrdersService {
         .userId(order.getUserId())
         .build();
     }
+
+    public OrdersEntity findById(Long id) {
+        return ordersRepository.findById(id)
+                .orElseThrow(() -> new RuntimeException("Order not found with id: " + id));
+    }
 }

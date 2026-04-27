@@ -15,7 +15,7 @@ import java.time.LocalDateTime;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-public class NofiticationsEntity {
+public class NotificationsEntity {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
